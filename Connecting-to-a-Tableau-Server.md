@@ -9,7 +9,7 @@ _serverVersion_: member of the ServerVersion enum. Currently only **server9** is
 
     var url = new TableauServerUrls("http://", "tableauserver", "MyTableauSite", 1000, ServerVersion.server9);
 
-You will also need the **TableauServerSignIn** class in order to authenticate. It takes the following parameters in its constructor.
+You will also need the **TableauServerSignIn** class in order to authenticate. It takes the following parameters in its constructor.  
 _onlineUrls_: an instance of a TableauServerUrls  
 _userName_: the username you are using to connect to Tableau. If AD integration is enabled, this would include your domain name  
 _password_: the password for the username provided  
