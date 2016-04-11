@@ -20,7 +20,7 @@ If your client is configured for Trusted Authentication, you can use the Trusted
             viewQuery.ExecuteRequest();
             var view = viewQuery.Views.First();
             
-            var trustedUrls = new TrustedUrls(workbook.Id, view.Id, url, signIn);
+            var trustedUrls = new TrustedUrls(workbook.Name.Replace(" ", string.Empty), view.Name.Replace(" ", string.Empty), url, signIn);
 
             // Add properties which are required for the View
             trustedUrls.AddViewParameter("ProjectId", new Guid("dbad434a-c55a-46d2-bc00-e45eec37ad1c"));
