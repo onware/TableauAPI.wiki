@@ -4,7 +4,7 @@ If it returns -1, then you should refer to https://onlinehelp.tableau.com/curren
 
     public class Workbooks
     {  
-        public ICollection<ServerData.SiteView> GetTicket)  
+        public void GetTicket()  
         {  
             var logs = new TaskStatusLogs();
             var url = new TableauServerUrls("http://", "tableauserver", "MyTableauSite", 1000, ServerVersion.server9);
